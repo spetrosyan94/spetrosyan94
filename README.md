@@ -16,4 +16,4 @@ I maintain an [Apple silicon fork](https://github.com/spetrosyan94/Ounce2NX/tree
 
 I’m working on Orbitals, Star Fox and Splatoon Raiders for the original Switch. I share console results on [GBAtemp](https://gbatemp.net/members/solidhard1.829716/).
 
-[**Dev updates & support on Boosty ↗**](https://boosty.to/solidhard1) · All updates are public.
+[YouTube](https://www.youtube.com/channel/UCedwhebR-IMMd2aiYN-Iqrg) · [**Dev updates & support on Boosty ↗**](https://boosty.to/solidhard1) · All updates are public.
